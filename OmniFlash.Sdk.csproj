@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>OmniFlash</RootNamespace>
+    <AssemblyName>OmniFlash.Sdk</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <!-- Keep tests out of the library build -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
+
+    <!-- NuGet metadata -->
+    <PackageId>OmniFlash.Sdk</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Omni Flash</Authors>
+    <Company>Omni Flash</Company>
+    <Description>Omni Flash .NET SDK — generate short videos (with synchronized audio) and images using the Gemini Omni Flash family of models. Sign in at https://omniflash.net/ to get an API key.</Description>
+    <PackageProjectUrl>https://omniflash.net/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/beamtrace/omniflash-sdk-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>omniflash;omni-flash;gemini-omni-flash;ai;video;image;seedance;sdk</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <Compile Remove="tests/**" />
+    <None Remove="tests/**" />
+    <EmbeddedResource Remove="tests/**" />
+  </ItemGroup>
+
+</Project>

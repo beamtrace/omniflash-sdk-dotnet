@@ -1,0 +1,13 @@
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/bin/Release/net8.0/OmniFlash.Sdk.deps.json
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/bin/Release/net8.0/OmniFlash.Sdk.dll
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/bin/Release/net8.0/OmniFlash.Sdk.pdb
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/bin/Release/net8.0/OmniFlash.Sdk.xml
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/OmniFlash.Sdk.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/OmniFlash.Sdk.AssemblyInfoInputs.cache
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/OmniFlash.Sdk.AssemblyInfo.cs
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/OmniFlash.Sdk.csproj.CoreCompileInputs.cache
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/OmniFlash.Sdk.dll
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/refint/OmniFlash.Sdk.dll
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/OmniFlash.Sdk.xml
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/OmniFlash.Sdk.pdb
+/Users/ab/aiRuntime/omniflash-sdks/dotnet/obj/Release/net8.0/ref/OmniFlash.Sdk.dll

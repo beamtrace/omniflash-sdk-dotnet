@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>OmniFlash.Sdk</id>
+    <version>0.1.0</version>
+    <authors>Omni Flash</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://omniflash.net/</projectUrl>
+    <description>Omni Flash .NET SDK — generate short videos (with synchronized audio) and images using the Gemini Omni Flash family of models. Sign in at https://omniflash.net/ to get an API key.</description>
+    <tags>omniflash omni-flash gemini-omni-flash ai video image seedance sdk</tags>
+    <repository type="git" url="https://github.com/beamtrace/omniflash-sdk-dotnet" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/Users/ab/aiRuntime/omniflash-sdks/dotnet/bin/Release/net8.0/OmniFlash.Sdk.dll" target="lib/net8.0/OmniFlash.Sdk.dll" />
+    <file src="/Users/ab/aiRuntime/omniflash-sdks/dotnet/bin/Release/net8.0/OmniFlash.Sdk.xml" target="lib/net8.0/OmniFlash.Sdk.xml" />
+    <file src="/Users/ab/aiRuntime/omniflash-sdks/dotnet/README.md" target="/README.md" />
+  </files>
+</package>

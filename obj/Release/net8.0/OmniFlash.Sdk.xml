@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OmniFlash.Sdk</name>
+    </assembly>
+    <members>
+        <member name="T:OmniFlash.OmniFlashClient">
+            <summary>
+            Client for the Omni Flash API (<see href="https://omniflash.net/"/>) — generate short videos
+            (with synchronized audio) and images using Google's Gemini Omni Flash family of models.
+            </summary>
+        </member>
+        <member name="M:OmniFlash.OmniFlashClient.#ctor(System.String,System.String,System.Net.Http.HttpClient)">
+            <summary>
+            Construct a client. If <paramref name="apiKey"/> is null, the <c>OMNIFLASH_API_KEY</c>
+            environment variable is read. Get a key from <see href="https://omniflash.net/"/>.
+            </summary>
+        </member>
+        <member name="M:OmniFlash.OmniFlashClient.CreateTaskAsync(OmniFlash.CreateTaskInput,System.Threading.CancellationToken)">
+            <summary>Submit a generation job.</summary>
+        </member>
+        <member name="M:OmniFlash.OmniFlashClient.GetTaskAsync(System.String,System.Threading.CancellationToken)">
+            <summary>Fetch the current state of a task.</summary>
+        </member>
+        <member name="M:OmniFlash.OmniFlashClient.RunAsync(OmniFlash.CreateTaskInput,OmniFlash.RunOptions,System.Threading.CancellationToken)">
+            <summary>Create a task and poll until it reaches a terminal state.</summary>
+        </member>
+        <member name="M:OmniFlash.OmniFlashClient.DeserializeCreatedTask(System.Text.Json.JsonDocument)">
+            Create response has only task_id/request_id/credits; force status to Queued.
+        </member>
+        <member name="T:OmniFlash.CreateTaskInput">
+            <summary>Request body for <c>POST /tasks/create</c>.</summary>
+        </member>
+        <member name="P:OmniFlash.CreateTaskInput.ModelId">
+            <summary>One of `seedance-2`, `gpt-image-2`, `nano-banana-2`.</summary>
+        </member>
+        <member name="P:OmniFlash.CreateTaskInput.Prompt">
+            <summary>Natural-language description of the desired output.</summary>
+        </member>
+        <member name="P:OmniFlash.CreateTaskInput.ImageUrls">
+            <summary>Optional reference images.</summary>
+        </member>
+        <member name="P:OmniFlash.CreateTaskInput.AspectRatio">
+            <summary>Optional aspect ratio (e.g. "16:9", "1:1").</summary>
+        </member>
+        <member name="T:OmniFlash.RunOptions">
+            <summary>Polling configuration for <see cref="M:OmniFlash.OmniFlashClient.RunAsync(OmniFlash.CreateTaskInput,OmniFlash.RunOptions,System.Threading.CancellationToken)"/>.</summary>
+        </member>
+        <member name="T:OmniFlash.OmniFlashException">
+            <summary>Exception type raised by <see cref="T:OmniFlash.OmniFlashClient"/>.</summary>
+        </member>
+        <member name="P:OmniFlash.OmniFlashException.Code">
+            <summary>Business code returned by the API (200=ok, 0=biz fail), if any.</summary>
+        </member>
+        <member name="P:OmniFlash.OmniFlashException.Status">
+            <summary>HTTP status code, if applicable.</summary>
+        </member>
+        <member name="T:OmniFlash.TaskInfo">
+            <summary>State of a generation job returned by the Omni Flash API.</summary>
+        </member>
+        <member name="P:OmniFlash.TaskInfo.OutputUrl">
+            <summary>Returns <see cref="P:OmniFlash.TaskInfo.VideoUrl"/>, else <see cref="P:OmniFlash.TaskInfo.ImageUrl"/>, else <see cref="P:OmniFlash.TaskInfo.AudioUrl"/>.</summary>
+        </member>
+    </members>
+</doc>
